@@ -1,6 +1,6 @@
 Welcome to the NACCulator wiki!
 
-Please see the [README.md](../../blob/master/README.md) for documentation.
+Please see the [README.md](https://github.com/ctsit/nacculator/blob/master/README.md) for documentation.
 
 ## Visual Studio Code Tips
 
